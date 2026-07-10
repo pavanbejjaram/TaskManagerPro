@@ -1,0 +1,8 @@
+@media (max-width: 600px) {
+    .control-panel, #task-form {
+        flex-direction: column;
+    }
+    #task-form button, .control-panel button {
+        width: 100%;
+    }
+}

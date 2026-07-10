@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Setup production server configs",
+    "priority": "High",
+    "dueDate": "2026-08-12",
+    "type": "Office",
+    "completed": false
+  },
+  {
+    "title": "Buy items for groceries",
+    "priority": "Low",
+    "dueDate": "2026-07-20",
+    "type": "Personal",
+    "completed": true
+  }
+]
